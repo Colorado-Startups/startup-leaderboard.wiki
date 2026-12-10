@@ -40,5 +40,5 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#22` | Startup Leaderboard Project Board | https://github.com/orgs/Colorado-Startups/projects/22 |
-| `Done` | `#1` Dataset + rubric + Ascendus MCP · `PR #4` 6-region sync | https://github.com/Colorado-Startups/startup-leaderboard/issues/1 |
+| `Done` | `#1` Dataset + rubric + Ascendus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/startup-leaderboard/issues/1 |
 | `Next` | `#6` March 2027 intake · `#7` Bayesian Fan Favorites · `PR #3` | https://github.com/Colorado-Startups/startup-leaderboard/issues |
