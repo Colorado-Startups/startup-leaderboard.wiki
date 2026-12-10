@@ -1,0 +1,16 @@
+# 🚀 Startup Leaderboard (`Ascendus`)
+
+## 🧭 Navigate
+- [🏠 Home](Home)
+- [🎯 Project board #22](https://github.com/orgs/Colorado-Startups/projects/22)
+- [🐛 Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues)
+- [📦 Code and docs](https://github.com/Colorado-Startups/startup-leaderboard)
+- [🌐 Live leaderboard](https://coloradostartups.org/leaderboard/)
+- [🔌 Ascendus MCP](https://coloradostartups.org/connect/#ascendus)
+
+## 🏛️ Ecosystem Hubs
+- [🏔️ Website](https://github.com/Colorado-Startups/website/wiki)
+- [📅 Events](https://github.com/Colorado-Startups/events/wiki)
+- [🧭 Resources](https://github.com/Colorado-Startups/resources/wiki)
+- [🪙 Startup Credits](https://github.com/Colorado-Startups/startup-credits/wiki)
+- [💎 Investor Leaderboard](https://github.com/Colorado-Startups/investor-leaderboard/wiki)
