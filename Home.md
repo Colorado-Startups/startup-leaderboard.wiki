@@ -42,3 +42,10 @@ flowchart LR
 | Board `#22` | Startup Leaderboard Project Board | https://github.com/orgs/Colorado-Startups/projects/22 |
 | `Done` | `#1` Dataset + rubric + Ascendus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/startup-leaderboard/issues/1 |
 | `Next` | `#6` March 2027 intake · `#7` Bayesian Fan Favorites · `PR #3` | https://github.com/Colorado-Startups/startup-leaderboard/issues |
+
+## 🔄 2026-12-10 Master Plan Sync
+
+| Surface | State | Trackers |
+| --- | --- | --- |
+| Live Hub Integration | Tab #1 (`Startups`) on `coloradostartups.org` nav (`website#234`, `ce462ef`); counts feed live Region Games rankings. | [`Project #22`](https://github.com/orgs/Colorado-Startups/projects/22) · [Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
