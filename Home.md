@@ -18,9 +18,11 @@ flowchart LR
 
 | Track | Measure | Guard |
 | --- | --- | --- |
+| Directory | `115` listed Colorado honoree companies across `21` sectors | Static JSON + Streamable HTTP `/mcp` |
 | Verified Revenue Growth | 3-year customer revenue growth % | Private D1 intake, verified ranges published, 90-day raw purge |
 | Verified Funding Growth | 3-year funding growth % | Same D1 wall and 90-day purge |
-| Fan Favorites | 7 weighted criteria (`1` to `5`, Bayesian `m = 10`) | Email-verified raters, salted hashes |
+| Fan Favorites & Rubric | 7 weighted criteria (`1` to `5`, `N >= 5`, Bayesian `m = 10`, `24`-month half-life decay) | Reversible `top-public` visibility; email-verified salted hashes |
+| Product blueprint | [`blueprints/leaderboard-engine.yaml`](https://github.com/Colorado-Startups/startup-leaderboard/blob/main/blueprints/leaderboard-engine.yaml) · [`docs/LEADERBOARD_APP.md`](https://github.com/Colorado-Startups/startup-leaderboard/blob/main/docs/LEADERBOARD_APP.md) (`$99` Engine, `$0` Worker + D1) | Open core + Worker |
 | Web hub | `https://coloradostartups.org/leaderboard/` | Future-tense copy until April `verified` edition lands |
 | Named MCP | `https://coloradostartups.org/mcp/ascendus` | `READ_ONLY` keyless Streamable HTTP |
 | Discovery | `https://coloradostartups.org/mcp/ascendus/server-card` | `/.well-known/ai-catalog.json` (`0.9`) |
@@ -40,12 +42,12 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#22` | Startup Leaderboard Project Board | https://github.com/orgs/Colorado-Startups/projects/22 |
-| `Done` | `#1` Dataset + rubric + Ascendus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/startup-leaderboard/issues/1 |
+| `Done` | [`#9`](https://github.com/Colorado-Startups/startup-leaderboard/pull/9) (`56c6f16`) Ascendus + Venturus `$0` Worker, D1 migration & blueprint (`#8` closed) · `#1` · `PR #4` · `#5` | https://github.com/orgs/Colorado-Startups/projects/22 |
 | `Next` | `#6` March 2027 intake · `#7` Bayesian Fan Favorites · `PR #3` | https://github.com/Colorado-Startups/startup-leaderboard/issues |
 
-## 🔄 2026-12-10 Master Plan Sync
+## 🔄 Ecosystem Sync
 
 | Surface | State | Trackers |
 | --- | --- | --- |
 | Live Hub Integration | Tab #1 (`Startups`) on `coloradostartups.org` nav (`website#234`, `ce462ef`); counts feed live Region Games rankings. | [`Project #22`](https://github.com/orgs/Colorado-Startups/projects/22) · [Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues) |
-| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
+| Community Integration | Connected with open-source [`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
