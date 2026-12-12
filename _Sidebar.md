@@ -2,6 +2,8 @@
 
 ## 🧭 Navigate
 - [🏠 Home](Home)
+- [📊 Dual-Pillar Scoring](Dual-Pillar-Scoring)
+- [🤖 Ascendus MCP](Ascendus-MCP)
 - [🎯 Project board #22](https://github.com/orgs/Colorado-Startups/projects/22)
 - [🐛 Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues)
 - [📦 Code and docs](https://github.com/Colorado-Startups/startup-leaderboard)
