@@ -39,7 +39,8 @@ flowchart LR
 
 | State | Item | Link |
 | --- | --- | --- |
-| Board `#22` | Startup Leaderboard Project Board | [Project `#22`](https://github.com/orgs/Colorado-Startups/projects/22) |
-| `Done` | S7a (`PR #14`, `f8ab19e`) Node `24` TypeScript validator + unified rubric; `PR #9`, `PR #4`, `PR #2` | [Project `#22`](https://github.com/orgs/Colorado-Startups/projects/22) |
-| `Doing` | S7b D1 ratings/tokens/proof vault (`#12`), `leaderbeard` pin, strict `.ts`, dual-spec `/mcp`, Dependabot pins (`#13`) | [Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues) |
-| `Next` | `#6` March 2027 verified growth intake · `#7` Fan Favorites live rating rollout | [Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues) |
+| Board `#22` | Startup Leaderboard Project Board (ordered `Next` -> `Done`) | [Project `#22`](https://github.com/orgs/Colorado-Startups/projects/22) |
+| `Next` (`P1`) | `#6` Run March 2027 verified 3-year revenue and funding intake -> April reveal | [Issue `#6`](https://github.com/Colorado-Startups/startup-leaderboard/issues/6) |
+| `Next` (`P2`) | `#7` Publish Bayesian 7-criteria Startup Karma (`N >= 5` quorum, `m = 10`, `C = 3.0`) | [Issue `#7`](https://github.com/Colorado-Startups/startup-leaderboard/issues/7) |
+| `Done` | `S7a`/`S7b` (`PR #14`, `D1` ratings + 90d proof purge + `leaderbeard` pin), `PR #4`, `#8`, `#10`-`#13` | [Closed Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
+| Engine | Upstream engine & Claude Directory consolidated on `Colorado-Startups/leaderbeard` | [Leaderbeard Wiki](https://github.com/Colorado-Startups/leaderbeard/wiki) |
