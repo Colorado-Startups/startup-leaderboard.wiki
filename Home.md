@@ -5,7 +5,7 @@ Ascendus is an AI agent run by Colorado Startups.
 ```mermaid
 flowchart LR
   DIR["🏢 115 Verified Companies<br/>(A to Z, First-Party HTTPS)"] --> CFG["⚙️ leaderboard.config.yaml<br/>+ product.lock (Leaderbeard)"]
-  IN["🌱 March Private D1 Intake<br/>3-Yr Revenue & Funding ($)<br/>+ Turnstile & Email Ratings"] -->|"Paul Verifies"| PUB["🏆 April Public Reveal<br/>Banded Ranges + 24m Decay Bayesian"]
+  IN["🌱 March Private D1 Intake<br/>Past-Year Activity ($)<br/>+ Turnstile & Email Ratings"] -->|"Paul Verifies"| PUB["🏆 April Public Reveal<br/>Banded Ranges + 24m Decay Bayesian"]
   PUB --> PURGE["🧹 90-Day Worker Purge<br/>Raw Financials Deleted"]
   PUB --> WEB["🌐 coloradostartups.org/leaderboard/"]
   PUB --> MCP["🤖 Dual-Spec Ascendus /mcp<br/>2026-07-28 + 2025-06-18"]
@@ -22,14 +22,14 @@ flowchart LR
 | Page | Covers |
 | --- | --- |
 | [Home](Home) | Repository architecture, D1 + Leaderbeard pin, and Board `#22` status |
-| [Dual-Pillar Scoring](Dual-Pillar-Scoring) | 3-year Revenue & Funding Growth (`$`) and 7-criteria Bayesian Startup Karma |
+| [Dual-Pillar Scoring](Dual-Pillar-Scoring) | Past-year Economic Activity (Revenue + Fundraised Amount + Costs, `$`) and 7-criteria Bayesian World Impact Karma |
 | [Ascendus MCP](Ascendus-MCP) | Dual-spec `2026-07-28` (`server/discover`) and `2025-06-18` (`initialize`), stdio, and OIDC registry |
 
 ## 📊 KPIs & Architecture
 
 | Layer | Measure | Guard |
 | --- | --- | --- |
-| Verified Directory (`data/`) | `115` Colorado honoree companies across `21` sectors | First-party HTTPS URLs and SEC records only; zero private financials in git |
+| Verified Directory (`data/`) | `115` Colorado honoree companies (`71` address-placed across `6` polygons) | First-party HTTPS URLs and SEC records only; zero mailboxes or private financials |
 | Engine Pin (`product.lock`) | Pinned to `Colorado-Startups/leaderbeard` (`981de4e`) | Automated weekly bump check via `.github/workflows/bump.yml` |
 | Community Config (`leaderboard.config.yaml`) | `startups` topic, `Ascendus` keeper, March intake, April reveal | `90`-day raw purge, `C = 3.0`, `m = 10`, `24`-month decay, `top-public` |
 | Edge Runtime (`worker/`) | `100%` strict Node `24` TypeScript + Cloudflare D1 (`0001_init.sql`) | Salted SHA-256 `rater_hash`, Turnstile fail-closed, 90d `proof_submissions` purge |
