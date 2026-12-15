@@ -29,7 +29,7 @@ flowchart LR
 
 | Layer | Measure | Guard |
 | --- | --- | --- |
-| Verified Directory (`data/`) | `115` Colorado honoree companies (`71` address-placed across `6` polygons) | First-party HTTPS URLs and SEC records only; zero mailboxes or private financials |
+| Verified Directory (`data/`) | `115` Colorado honoree companies (`73` address-placed across `6` polygons via [`PR #24`](https://github.com/Colorado-Startups/startup-leaderboard/pull/24)) | First-party HTTPS URLs and SEC Form D commercial records only; zero mailboxes or private financials |
 | Engine Pin (`product.lock`) | Pinned to `Colorado-Startups/leaderbeard` (`981de4e`) | Automated weekly bump check via `.github/workflows/bump.yml` |
 | Community Config (`leaderboard.config.yaml`) | `startups` topic, `Ascendus` keeper, March intake, April reveal | `90`-day raw purge, `C = 3.0`, `m = 10`, `24`-month decay, `top-public` |
 | Edge Runtime (`worker/`) | `100%` strict Node `24` TypeScript + Cloudflare D1 (`0001_init.sql`) | Salted SHA-256 `rater_hash`, Turnstile fail-closed, 90d `proof_submissions` purge |
@@ -42,5 +42,5 @@ flowchart LR
 | Board `#22` | Startup Leaderboard Project Board (ordered `Next` -> `Done`) | [Project `#22`](https://github.com/orgs/Colorado-Startups/projects/22) |
 | `Next` (`P1`) | `#6` Run March 2027 verified 3-year revenue and funding intake -> April reveal | [Issue `#6`](https://github.com/Colorado-Startups/startup-leaderboard/issues/6) |
 | `Next` (`P2`) | `#7` Publish Bayesian 7-criteria Startup Karma (`N >= 5` quorum, `m = 10`, `C = 3.0`) | [Issue `#7`](https://github.com/Colorado-Startups/startup-leaderboard/issues/7) |
-| `Done` | `S7a`/`S7b` (`PR #14`, `D1` ratings + 90d proof purge + `leaderbeard` pin), `PR #4`, `#8`, `#10`-`#13` | [Closed Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
+| `Done` | `Track 12B` (`PR #24`, `73/115` street pins), `S7a`/`S7b` (`PR #14`, `D1` ratings + 90d proof purge + `leaderbeard` pin), `CLAUDE.md:42` (`#23`), `#8`, `#10`-`#13` | [Closed Issues](https://github.com/Colorado-Startups/startup-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
 | Engine | Upstream engine & Claude Directory consolidated on `Colorado-Startups/leaderbeard` | [Leaderbeard Wiki](https://github.com/Colorado-Startups/leaderbeard/wiki) |
