@@ -6,7 +6,7 @@ Ascendus is an AI agent run by Colorado Startups.
 flowchart LR
   S1["MCP 2026-07-28 (server/discover)"] --> CORE["Shared Pure TypeScript mcp/core.ts"]
   S2["MCP 2025-06-18 (initialize)"] --> CORE
-  CORE --> HTTP["Cloudflare Worker /mcp + /mcp/ascendus + RFC 9728"]
+  CORE --> HTTP["Cloudflare Worker /mcp + /mcp/ascendus"]
   CORE --> STDIO["Offline Stdio Server (mcp/stdio-server.ts)"]
   CORE --> REG["MCP Registry (io.github.Colorado-Startups/ascendus)"]
   classDef mcp fill:#F5F3FF,stroke:#7C3AED,color:#4C1D95
@@ -27,22 +27,23 @@ flowchart LR
 | Tool | Purpose |
 | --- | --- |
 | `search_startups` | Filter verified directory companies by words, sector, city, corridor slug, or edition group |
-| `top_growth` | Query annual 3-year verified `revenue-growth` or `funding-growth` standings |
+| `top_growth` | Query honest status and verified standings for past-year economic activity (`revenue-growth`, `funding-growth`) |
 | `fan_favorites` | Query D1-backed 7-criteria Bayesian and 24-month decayed Fan Favorites standings |
 | `startup_profile` | Fetch first-party profile, corridor, founded year, and sources for one company ID |
 | `sector_stats` | Count verified Colorado companies by sector |
 
-## 🗺️ Six Locked Regions + Elsewhere
+## 🗺️ Seven Locked Regions + Elsewhere
 
 | Slug | Domain | Coverage |
 | --- | --- | --- |
-| `photon-mountain` | `photonmountain.co` | Boulder, Golden, Arvada, Denver |
+| `photon-mountain` | `photonmountain.co` | North and West Denver, Boulder, Golden, Arvada, and surrounding suburbs |
 | `space-peak` | `spacepeak.co` | Colorado Springs, Fountain |
 | `fusion-canyon` | `fusioncanyon.co` | Fort Collins, Loveland, Windsor |
-| `genome-basin` | `genomebasin.co` | Fitzsimons / CU Anschutz (Aurora life sciences) |
-| `aero-plateau` | `aeroplateau.co` | DIA / CASP through Aurora to Centennial Airport |
-| `therma-mesa` | `thermamesa.co` | Durango / Southwest Colorado |
-| `elsewhere` | none | Colorado communities outside the 6 locked regions |
+| `genome-basin` | `genomebasin.co` | South and Central Denver, Fitzsimons / CU Anschutz (Aurora), Englewood, Lakewood, Littleton, and surrounding suburbs |
+| `aero-plateau` | `aeroplateau.co` | DIA / CASP through Aurora to Centennial Airport (Centennial, Lone Tree, and surrounding suburbs) |
+| `therma-caldera` | `thermacaldera.co` | Durango / Southwest Colorado |
+| `helios-mesa` | `heliosmesa.co` | Grand Junction / Fruita / Palisade |
+| `elsewhere` | none | Colorado communities outside the 7 locked regions |
 
 ## 🏷️ Registry Identity
 

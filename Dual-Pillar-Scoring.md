@@ -4,8 +4,8 @@ Ascendus is an AI agent run by Colorado Startups.
 
 ```mermaid
 flowchart LR
-  L1["Layer 1: Verified Startup Directory (A to Z)"] --> Q["2D Proof ($) x Startup Karma Standings"]
-  L2["Layer 2: 3-Yr Revenue & Funding Growth ($) (March -> April, 90d purge)"] --> Q
+  L1["Layer 1: Verified Startup Directory (A to Z, unranked)"] --> Q["2D Proof ($) x Startup Karma Standings"]
+  L2["Layer 2: Past-Year Verified Economic Activity ($) (March -> April, 90d purge)"] --> Q
   L3["Layer 3: Startup Karma (7 criteria, C=3.0, m=10, 24m decay, N>=5 top-public)"] --> Q
   classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
   classDef green fill:#DCFCE7,stroke:#16A34A,color:#14532D
@@ -13,14 +13,14 @@ flowchart LR
   class Q green
 ```
 
-## 💰 Pillar 1: 3-Year Verified Revenue & Funding Growth (`$`)
+## 💰 Pillar 1: Past-Year Verified Economic Activity (`$`)
 
 | Rule | Policy |
 | --- | --- |
-| Window | Rolling `3`-year verified revenue growth (`%` + banded USD range) and verified funding growth (`%` + USD) |
-| Intake month | March via private Cloudflare D1 intake (`POST /api/proof-intake`) |
-| Reveal month | Early April after verification |
-| Raw retention | All raw `proof_submissions` rows purge `90` days after publication while preserving banded public `company_aggregates` |
+| Window | Past `1` year verified economic activity (`Revenue + Fundraised Amount + Costs`, `$`) and verified funding total (`$`) |
+| Intake month | March via private Cloudflare D1 intake (`coloradostartups.org/leaderboard/nominate/`); nominations remain open through March 31, 2027 |
+| Reveal month | Early April after Paul verifies private D1 submissions using a local Wrangler/Cloudflare OAuth script |
+| Raw retention | All raw `proof_submissions` / nomination financials purge `90` days post-publish while preserving banded public ranges |
 | Git boundary | Zero raw financial sheets, contracts, or unverified dollar totals enter git |
 
 ## ⭐ Pillar 2: Startup Karma (7 Criteria)
@@ -40,7 +40,7 @@ flowchart LR
 | `product_innovation` | Product Innovation & Craft | `0.20` |
 | `customer_traction` | Customer Love & Traction | `0.20` |
 | `founder_grit` | Founder Grit & Leadership | `0.15` |
-| `colorado_impact` | Colorado Community Impact | `0.15` |
+| `colorado_impact` | World Impact, Goodwill & Ecosystem Benefit | `0.15` |
 | `team_culture` | Team Culture & Workplace | `0.10` |
 | `market_ambition` | Category & Market Ambition | `0.10` |
 | `momentum` | Momentum & Velocity | `0.10` |
